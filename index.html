@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Norveška - Zemlja Fjordova</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4f7fb;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+            url('https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=1600&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero {
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 70px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 10px black;
+        }
+
+        .hero p {
+            font-size: 24px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            background: #d6001c;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0b3d91;
+            transform: scale(1.05);
+        }
+
+        nav {
+            background: #0b3d91;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 10px 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffd700;
+        }
+
+        section {
+            padding: 70px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 42px;
+            color: #0b3d91;
+            margin-bottom: 10px;
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 100%;
+            border-radius: 18px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            color: #0b3d91;
+            margin-bottom: 12px;
+        }
+
+        .facts {
+            background: #0b3d91;
+            color: white;
+        }
+
+        .facts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .fact-box {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        .fact-box h3 {
+            font-size: 38px;
+            color: #ffd700;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: 0.4s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.04);
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        @media(max-width: 768px) {
+            .hero h1 {
+                font-size: 45px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <h1>Norveška</h1>
+        <p>Zemlja fjordova, severnog svetla i neverovatne prirode</p>
+        <a href="#about" class="btn">Istraži Norvešku</a>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#about">O Norveškoj</a></li>
+        <li><a href="#cities">Gradovi</a></li>
+        <li><a href="#nature">Priroda</a></li>
+        <li><a href="#facts">Zanimljivosti</a></li>
+        <li><a href="#gallery">Galerija</a></li>
+    </ul>
+</nav>
+
+<section id="about">
+    <div class="section-title">
+        <h2>O Norveškoj</h2>
+        <p>Jedna od najlepših i najrazvijenijih zemalja sveta</p>
+    </div>
+
+    <div class="about">
+        <div>
+            <img src="https://images.unsplash.com/photo-1509356843151-3e7d96241e11?q=80&w=1200&auto=format&fit=crop" alt="Norveska fjordovi">
+        </div>
+
+        <div>
+            <p>
+                Norveška se nalazi u severnoj Evropi na Skandinavskom poluostrvu.
+                Poznata je po spektakularnim fjordovima, planinama, glečerima i izuzetno čistoj prirodi.
+                Glavni grad je Oslo, dok su poznati gradovi i Bergen, Trondheim i Stavanger.
+            </p>
+
+            <br>
+
+            <p>
+                Zemlja ima veoma visok životni standard i jedan je od lidera po kvalitetu života.
+                Norveška je poznata po nafti i gasu, ali i po ogromnom ulaganju u ekologiju,
+                obrazovanje i obnovljive izvore energije.
+            </p>
+
+            <br>
+
+            <p>
+                Tokom zime moguće je videti auroru borealis odnosno severno svetlo,
+                dok leti u severnim delovima zemlje Sunce gotovo nikada ne zalazi.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="cities">
+    <div class="section-title">
+        <h2>Poznati Gradovi</h2>
+        <p>Najvažniji gradovi Norveške</p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1603542648955-039310d9ed75?q=80&w=1200&auto=format&fit=crop" alt="Oslo">
+            <div class="card-content">
+                <h3>Oslo</h3>
+                <p>
+                    Glavni grad Norveške poznat po modernoj arhitekturi, muzejima,
+                    zelenim površinama i kvalitetnom životu.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517935706615-2717063c2225?q=80&w=1200&auto=format&fit=crop" alt="Bergen">
+            <div class="card-content">
+                <h3>Bergen</h3>
+                <p>
+                    Grad okružen planinama i fjordovima, poznat po starim drvenim kućama
+                    i kišovitom vremenu.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?q=80&w=1200&auto=format&fit=crop" alt="Tromso">
+            <div class="card-content">
+                <h3>Tromsø</h3>
+                <p>
+                    Jedno od najboljih mesta za posmatranje severnog svetla i polazna tačka
+                    za arktičke avanture.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="nature">
+    <div class="section-title">
+        <h2>Priroda Norveške</h2>
+        <p>Neverovatni pejzaži i prirodna čuda</p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=1200&auto=format&fit=crop" alt="Fjordovi">
+            <div class="card-content">
+                <h3>Fjordovi</h3>
+                <p>
+                    Duboki morski zalivi okruženi strmim planinama predstavljaju simbol Norveške.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1508261305436-4f1d6c1d2f02?q=80&w=1200&auto=format&fit=crop" alt="Severno svetlo">
+            <div class="card-content">
+                <h3>Severno Svetlo</h3>
+                <p>
+                    Aurora borealis je prirodni fenomen koji obasjava nebo zelenim i ljubičastim bojama.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1200&auto=format&fit=crop" alt="Planine">
+            <div class="card-content">
+                <h3>Planine i Glečeri</h3>
+                <p>
+                    Norveška ima hiljade planinskih vrhova i ogromne glečere savršene za planinarenje.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="facts" id="facts">
+    <div class="section-title">
+        <h2>Zanimljivosti</h2>
+        <p>Neke neverovatne činjenice o Norveškoj</p>
+    </div>
+
+    <div class="facts-grid">
+        <div class="fact-box">
+            <h3>5.5M</h3>
+            <p>Stanovnika</p>
+        </div>
+
+        <div class="fact-box">
+            <h3>1000+</h3>
+            <p>Fjordova</p>
+        </div>
+
+        <div class="fact-box">
+            <h3>Oslo</h3>
+            <p>Glavni grad</p>
+        </div>
+
+        <div class="fact-box">
+            <h3>1905</h3>
+            <p>Godina nezavisnosti</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <div class="section-title">
+        <h2>Galerija Norveške</h2>
+        <p>Pogledaj lepote ove neverovatne zemlje</p>
+    </div>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1200&auto=format&fit=crop" alt="Norveska 1">
+        <img src="https://images.unsplash.com/photo-1517825738774-7de9363ef735?q=80&w=1200&auto=format&fit=crop" alt="Norveska 2">
+        <img src="https://images.unsplash.com/photo-1528127269322-539801943592?q=80&w=1200&auto=format&fit=crop" alt="Norveska 3">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="Norveska 4">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop" alt="Norveska 5">
+        <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?q=80&w=1200&auto=format&fit=crop" alt="Norveska 6">
+    </div>
+</section>
+
+<footer>
+    <p>Napravljen HTML & CSS sajt o Norveškoj | 2026</p>
+</footer>
+
+</body>
+</html>
